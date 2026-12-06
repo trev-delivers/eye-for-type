@@ -62,5 +62,6 @@ again. That's on purpose.
 ## Writing
 
 Copy on the site, the README and commit messages follow the write-like-trev
-skill in obvious: plain, UK spelling, no em dashes, and none of the
+skill in obvious. The skills live in obvious only: this repo is a public site
+for fun with type, so don't copy or sync them in here. The rules in short: plain, UK spelling, no em dashes, and none of the
 correction-style lines it bans.
